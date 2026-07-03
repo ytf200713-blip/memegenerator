@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://memegenerator.net/sitemap.xml
+Sitemap: https://memegenerators.net/sitemap.xml

@@ -206,8 +206,8 @@ function draw() {
     ctx.lineWidth = 3;
     ctx.textAlign = "right";
     ctx.textBaseline = "bottom";
-    ctx.strokeText("made on memegenerator.net", width - 24, height - 18);
-    ctx.fillText("made on memegenerator.net", width - 24, height - 18);
+    ctx.strokeText("made on memegenerators.net", width - 24, height - 18);
+    ctx.fillText("made on memegenerators.net", width - 24, height - 18);
     ctx.restore();
   }
 }
